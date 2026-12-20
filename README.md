@@ -175,3 +175,10 @@ node --test dsh-claude-memory/test         # 只跑 claude-memory
 
 插件依赖的宿主包版本固定为 `0.2.1-rc.2`；升级 dsh 时如果宿主 API 变化
 （例如 `workingDirectory` 服务），需要同步适配并重跑测试。
+
+---
+
+## 许可协议
+
+- 本仓库自研插件（`dsh-claude-memory`、`dsh-tool-guards`、`dsh-mcp-blender`、`dsh-mcp-comfy`、`dsh-mcp-huggingface`、`dsh-mcp-rea`）采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。
+- `dsh-superagent/` 为 DeepSeek Harness Team 上游作品，保留其原有 [MIT License](./dsh-superagent/LICENSE)。
